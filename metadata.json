@@ -1,0 +1,6 @@
+{
+  "name": "Vetiva Financial Portal",
+  "description": "An interactive, real-time stock market, wealth advisory, and research workspace inspired by Vetiva.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

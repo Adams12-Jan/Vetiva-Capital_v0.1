@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Vetiva Authentic Color Scheme */
+  --color-brand-maroon-900: #580c1e;
+  --color-brand-maroon-800: #720917;
+  --color-brand-maroon-600: #9d0208;
+  --color-brand-maroon-300: #d00000;
+  --color-brand-navy-950: #060b13;
+  --color-brand-navy-900: #0d1b2a;
+  --color-brand-navy-800: #1b263b;
+  --color-brand-navy-700: #415a77;
+  --color-brand-navy-300: #778da9;
+  --color-brand-gold-500: #b89230;
+  --color-brand-gold-400: #d4af37;
+  --color-brand-gold-100: #f4ebd0;
+
+  --animate-ticker: ticker 40s linear infinite;
+
+  @keyframes ticker {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+  }
+}
+
+/* Custom CSS Scrollbars and Ticker styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 146, 48, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 146, 48, 0.6);
+}
+
+.glow-maroon {
+  box-shadow: 0 4px 30px rgba(114, 9, 23, 0.15);
+}
+
+.glow-gold {
+  box-shadow: 0 4px 35px rgba(212, 175, 55, 0.1);
+}
